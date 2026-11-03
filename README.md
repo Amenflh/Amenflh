@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Amen Allah Felah</h1>
-<h3 align="center">AI & Data Science Engineering Student | Machine Learning | Deep Learning | Intelligent Systems</h3>
+<h3 align="center">AI & Data Science Engineer | AI | MACHINE LEARNING | AGENTIC AI | GENERATIVE AI</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amenflh" target="_blank">
