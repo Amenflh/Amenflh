@@ -71,6 +71,13 @@ I enjoy transforming data into actionable insights and developing impactful solu
 
 ## 🚀 Projects
 
+### ⭐ Featured – public, tested, with reproducible evaluation
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**insurance-claims-agent**](https://github.com/Amenflh/insurance-claims-agent) | Agentic claims assessment: structured extraction of FR/EN claim reports, hybrid retrieval over policy wordings, cited coverage decision with human-review guardrails, held-out evaluation (synthetic data) | LangGraph · Pydantic · BM25 + TF-IDF (RRF) · FastAPI · Docker · GitHub Actions |
+| [**text2sql-agent-eval**](https://github.com/Amenflh/text2sql-agent-eval) | Self-correcting Text-to-SQL agent on a synthetic banking database: schema linking, read-only guardrails, execution-based benchmark before/after self-correction | SQLite · FastAPI · Docker · GitHub Actions |
+
 ### 📈 Intelligent Revenue Forecasting System – Orange Tunisie
 - Revenue prediction using **LSTM**
 - Interactive dashboard with **Streamlit**
